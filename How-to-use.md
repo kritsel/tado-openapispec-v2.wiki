@@ -9,17 +9,20 @@ Replace `<version tag>` with the proper version number or with `latest`.
 `https://raw.githubusercontent.com/kritsel/tado-openapispec-v2/<version tag>/tado-openapispec-v2.yaml`
 
 Examples:
-* link to a specific version: https://raw.githubusercontent.com/kritsel/tado-openapispec-v2/v2.2024.08.01.3/tado-openapispec-v2.yaml
-* link to latest version: https://raw.githubusercontent.com/kritsel/tado-openapispec-v2/latest/tado-openapispec-v2.yaml
+* reference to a specific version: `https://raw.githubusercontent.com/kritsel/tado-openapispec-v2/v2.2024.08.01.3/tado-openapispec-v2.yaml`
+* reference to latest version: `https://raw.githubusercontent.com/kritsel/tado-openapispec-v2/latest/tado-openapispec-v2.yaml`
 
-## Example applications
+## Examples 
 
-Here are some example applications which use the API definition
+Here are some examples which show how you can use the API definition
 
 * Kotlin demo application with generated API client code which uses this API
   definition as input: https://github.com/kritsel/tado-api-demo-kotlin
 * Java demo application with generated API client code which uses this API
   definition as input: https://github.com/kritsel/tado-api-demo-java
+* Import API definition into Postman: https://learning.postman.com/docs/designing-and-developing-your-api/importing-an-api/
+
+
 
 
 
