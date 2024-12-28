@@ -8,4 +8,4 @@
 
 [OAuth 2.0 authentication](OAuth-2.0-authentication)
 
-[API test set‐up](API-test-set‐up)
+[Automated API test](Automated-API-test)
