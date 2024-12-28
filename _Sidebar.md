@@ -4,4 +4,4 @@
 [API definition features](API-definition-features)
 
 
-[tado&ordm; X](tado-ordm-x)
+[tado&ordm; X](tado&ordm;-X)
