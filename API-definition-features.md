@@ -86,7 +86,7 @@ See [tado X](tado-x)
 
 An automated weekly test determines that the API definition is still in line with the actual API
 (tado can introduce both trivial and breaking changes to their API at any given time!)
-See [Automated API test](API-test-set-up) for more details.
+See [Automated API test](Automated-API-test) for more details.
 
 
 
