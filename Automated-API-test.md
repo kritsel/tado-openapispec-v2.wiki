@@ -42,7 +42,7 @@ and consists of the following elements:
    *(*see the limitations above)*
 * `maven-failsafe-plugin` is used to execute the integration tests
 * `maven-site-plugin`in combination with `maven-surefire-report-plugin` is used to generate a website which includes a test report for the integration tests
-* `GitHub workflow` is used to publish the test report to `GitHub` pages.
+* `GitHub workflow` is used to publish the website (including the test report) to `GitHub` pages.
 
 
 ## API test results
