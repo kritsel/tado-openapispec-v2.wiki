@@ -80,13 +80,13 @@ developer tools, you can see other tado APIs scrolling by as well.
 
 ## Tado X support
 
-See [tado X](tado-xmd)
+See [tado X](tado-x)
 
 ## Quality control
 
 An automated weekly test determines that the API definition is still in line with the actual API
 (tado can introduce both trivial and breaking changes to their API at any given time!)
-See [Automated API test](api-test.html) for more details.
+See [Automated API test](API-test-set-up) for more details.
 
 
 
