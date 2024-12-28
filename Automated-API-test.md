@@ -33,17 +33,18 @@ This introduces some limitations as to what can be tested.
 
 
 ## How
-The automated API test is based on `kotlin`, `spring-boot`, `maven` and `GitHub workflows` technology,
+The automated API test is based on `kotlin`, `spring-boot`, `maven`, `GitHub workflows` and `GitHub pages` technology,
 and consists of the following elements:
 
 * `openapi-generator-maven-plugin` is used to generate kotlin API client code based on this API definition
-*  a set of kotlin integration tests which together cover almost* all operations in the API definition
-   *(* see the limitations above)*
+* `spring-boot` is used as the integration test framework and to support OAuth 2.0 authentication
+*  multiple integration tests are implemented in `kotlin` which cover the majority* of operations in the API definition
+   *(*see the limitations above)*
 * `maven-failsafe-plugin` is used to execute the integration tests
-* `maven-surefire-report-plugin` is used to generate a test report based on the integration test results
-* `GitHub workflow` is used to publish the test report to the website you are reading now
+* `maven-site-plugin`in combination with `maven-surefire-report-plugin` is used to generate a website which includes a test report for the integration tests
+* `GitHub workflow` is used to publish the test report to `GitHub` pages.
 
 
 ## API test results
 
-The [API test report](https://kritsel.github.io/tado-openapispec-v2/failsafe-report.html) lists the results of the most recently executed API test.
+The [API test report](https://kritsel.github.io/tado-openapispec-v2/failsafe-report.html) presents the results of the most recently executed API test.
