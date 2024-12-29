@@ -37,12 +37,12 @@ The automated API test is based on `kotlin`, `spring-boot`, `maven`, `GitHub wor
 and consists of the following elements:
 
 * `openapi-generator-maven-plugin` is used to generate kotlin API client code based on the tado API definition
-* `spring-boot` is used as the integration test framework and to support OAuth 2.0 authentication
+* `spring-boot` is used as the integration test framework and to implement the OAuth 2.0 authentication mechanism
 *  multiple integration tests are implemented in `kotlin` which cover the majority* of operations in the API definition
    *(*see the limitations above)*
 * `maven-failsafe-plugin` is used to execute the integration tests
-* `maven-site-plugin`in combination with `maven-surefire-report-plugin` is used to generate a website which includes a test report for the integration tests
-* `GitHub workflow` is used to publish the website (including the test report) to `GitHub` pages.
+* `maven-site-plugin`in combination with `maven-surefire-report-plugin` is used to generate a mini-website which includes a test report for the integration tests and a Swagger UI page for the API definition
+* `GitHub workflow` is used to publish the mini-website to `GitHub` pages.
 
 
 ## API test results
