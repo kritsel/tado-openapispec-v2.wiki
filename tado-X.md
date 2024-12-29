@@ -20,10 +20,10 @@ More info on tado API support for tado&ordm; X can be found here:
 * https://community.tado.com/en-gb/discussion/25101/tado-x-api
 * https://community.tado.com/en-gb/discussion/25399/zones-and-devices-in-the-tado-x-api
 * https://community.tado.com/en-gb/discussion/23573/tado-x-breaking-api-changes
-* https://github.com/gedhi/tadox-postman-collection
-* https://github.com/wmalgadey/PyTado (fork of https://github.com/chrism0dwk/PyTado)
+* https://github.com/wmalgadey/PyTado (best maintained fork of https://github.com/chrism0dwk/PyTado)
 * https://github.com/aweddell/PyTadoX/tree/TadoX-Support (another fork of https://github.com/chrism0dwk/PyTado)
 * https://github.com/svobop/PyTado (another fork of https://github.com/chrism0dwk/PyTado)
+* https://github.com/gedhi/tadox-postman-collection
 
 ## tado&ordm; X support via https://my.tado.com/api/v2
 
