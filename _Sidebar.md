@@ -1,6 +1,6 @@
 [Home]()
 
-[API definition features](API-definition-features)
+[API definition features and limitations](API-definition-features-and-limitations)
 
 [tado&ordm; X](tado-X)
 
