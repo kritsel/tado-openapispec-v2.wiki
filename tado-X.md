@@ -24,7 +24,10 @@ More info on tado API support for tado&ordm; X can be found here:
 * https://github.com/wmalgadey/PyTado (fork of https://github.com/chrism0dwk/PyTado)
 * https://github.com/aweddell/PyTadoX/tree/TadoX-Support (another fork of https://github.com/chrism0dwk/PyTado)
 * https://github.com/svobop/PyTado (another fork of https://github.com/chrism0dwk/PyTado)
-* 
+
+## tado&ordm; X support via https://my.tado.com/api/v2
+
+The summary of operation groups (and sometimes of individual operations) in the API definition for https://my.tado.com/api/v2 contains a label which indicates if it is supported for tado&ordm; X supported homes.
 
 ## Why can't you create an API definition for https://hops.tado.com as well?
 
